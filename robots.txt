@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thanhpikachu-design.github.io/voice-morph-studio-privacy/sitemap.xml
